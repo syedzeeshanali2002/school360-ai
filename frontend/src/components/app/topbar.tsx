@@ -11,7 +11,7 @@ import { Select } from "@/components/ui/select";
 import { initials } from "@/lib/utils";
 
 const titles: Array<{ match: (path: string) => boolean; title: string; subtitle: string }> = [
-  { match: (p) => p === "/", title: "Dashboard", subtitle: "Live financial health of your school" },
+  { match: (p) => p === "/dashboard", title: "Dashboard", subtitle: "Live financial health of your school" },
   { match: (p) => p.startsWith("/students"), title: "Students", subtitle: "Enrolment, guardians and ledgers" },
   { match: (p) => p.startsWith("/fees"), title: "Fee structures", subtitle: "Assign and track fee plans" },
   { match: (p) => p.startsWith("/payments"), title: "Payments", subtitle: "Collections, receipts and refunds" },

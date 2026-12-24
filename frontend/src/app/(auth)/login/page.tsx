@@ -29,7 +29,7 @@ export default function LoginPage() {
     try {
       await login({ email: email.trim(), password });
       toast.success("Welcome back");
-      router.replace("/");
+      router.replace("/dashboard");
     } catch (err) {
       setError(err instanceof ApiError ? err.message : "Unable to sign in. Try again.");
     } finally {

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # School360 AI
 
 Multi-tenant school management, finance, fee collection, WhatsApp reminders, and AI marketing platform.
@@ -174,3 +175,6 @@ Celery beat schedules:
 - Scale API and Celery worker replicas independently; run exactly one Celery beat instance.
 
 See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/ROADMAP.md](docs/ROADMAP.md) for more detail.
+=======
+# school360
+>>>>>>> 1042c5944c53383acf7cd3cbfc3e0ad41b8c04ee

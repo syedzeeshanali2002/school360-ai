@@ -54,7 +54,7 @@ export default function RegisterPage() {
         school_name: form.school_name.trim(),
       });
       toast.success("Your school is ready");
-      router.replace("/");
+      router.replace("/dashboard");
     } catch (err) {
       setError(err instanceof ApiError ? err.message : "Unable to create your school. Try again.");
     } finally {

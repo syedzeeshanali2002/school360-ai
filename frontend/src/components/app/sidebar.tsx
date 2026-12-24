@@ -20,7 +20,7 @@ import { useAuth } from "@/lib/auth";
 import { cn, initials } from "@/lib/utils";
 
 const navigation = [
-  { href: "/", label: "Dashboard", icon: LayoutDashboard },
+  { href: "/dashboard", label: "Dashboard", icon: LayoutDashboard },
   { href: "/students", label: "Students", icon: Users },
   { href: "/fees", label: "Fee structures", icon: ReceiptText },
   { href: "/payments", label: "Payments", icon: CreditCard },
@@ -42,7 +42,7 @@ export function Sidebar({
   const { tenantName, user } = useAuth();
 
   function isActive(href: string) {
-    return href === "/" ? pathname === "/" : pathname.startsWith(href);
+    return href === "/dashboard" ? pathname === "/dashboard" : pathname.startsWith(href);
   }
 
   return (
@@ -61,7 +61,7 @@ export function Sidebar({
         )}
       >
         <div className="flex items-center justify-between px-5 py-5">
-          <Link href="/" className="flex items-center gap-3" onClick={onClose}>
+          <Link href="/dashboard" className="flex items-center gap-3" onClick={onClose}>
             <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-brand-600 text-white shadow-lg shadow-brand-600/25">
               <GraduationCap className="h-5 w-5" />
             </span>
